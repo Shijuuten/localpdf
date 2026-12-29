@@ -3,7 +3,7 @@
 PDF and image tools that run entirely in your browser. Files are processed on your device and are never uploaded.
 
 <!-- After deploying, replace USERNAME and remove this comment. -->
-**Live demo:** https://USERNAME.github.io/localpdf/
+**Live demo:** https://Shijuuten.github.io/localpdf/
 
 ## Tools
 
